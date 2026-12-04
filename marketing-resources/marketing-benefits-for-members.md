@@ -38,7 +38,7 @@ All LF Energy members receive a set of core marketing opportunities tied to thei
 As members deepen their involvement in LF Energy projects, additional opportunities emerge that highlight real-world impact and collaboration.  
 Opportunities for Deeper Project Engagement:
 
-* Case Studies and Adoption Stories: Showcasing how LF Energy projects are used in real-world deployments.  
+* Case Studies and Adoption Stories: Showcasing how LF Energy projects are used in real-world deployments. Case studies are limited to deployments involving a member organization.
 * Contributed Content: Sharing insights, technical perspectives, and lessons learned through LF Energy blog and content channels.  
 * Media Engagement: Inclusion in selected announcements related to project milestones, collaborations, or industry impact.  
 * Speaking Opportunities: Opportunities to represent projects and share expertise at industry events.  
